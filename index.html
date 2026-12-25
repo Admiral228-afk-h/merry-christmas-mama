@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A beautiful Christmas wish made with love for Mama." />
+    <meta name="theme-color" content="#0b2822" />
+    <title>Merry Christmas, Mama</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#letter">Skip to Mama’s letter</a>
+
+    <header class="hero" id="top">
+      <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+
+      <div class="hero__inner">
+        <nav class="topbar" aria-label="Main">
+          <a class="brand" href="#top" aria-label="For Mama, back to top">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-opacity=".45" />
+              <path
+                d="M20 6.5c1.15 7.1 6.4 12.35 13.5 13.5-7.1 1.15-12.35 6.4-13.5 13.5-1.15-7.1-6.4-12.35-13.5-13.5 7.1-1.15 12.35-6.4 13.5-13.5Z"
+                fill="currentColor"
+              />
+            </svg>
+            <span>For Mama</span>
+          </a>
+
+          <div class="topbar__meta">
+            <span class="topbar__date">Christmas 2026</span>
+            <button class="carol-button" id="carolToggle" type="button" aria-pressed="false">
+              <span class="carol-button__icon" aria-hidden="true">
+                <svg class="icon-note" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M9 17.5V6.2l9-2.2v11.3"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="6.5" cy="17.5" r="2.5" stroke="currentColor" stroke-width="1.7" />
+                  <circle cx="15.5" cy="15.3" r="2.5" stroke="currentColor" stroke-width="1.7" />
+                </svg>
+                <svg class="icon-stop" viewBox="0 0 24 24">
+                  <g fill="currentColor">
+                    <rect x="4" y="9" width="2.4" height="8" rx="1.2" />
+                    <rect x="8.5" y="5" width="2.4" height="14" rx="1.2" />
+                    <rect x="13" y="8" width="2.4" height="10" rx="1.2" />
+                    <rect x="17.5" y="4" width="2.4" height="16" rx="1.2" />
+                  </g>
+                </svg>
+              </span>
+              <span class="carol-button__label">Play a carol</span>
+            </button>
+          </div>
+        </nav>
+
+        <div class="hero__main">
+          <div class="hero__copy">
+            <p class="eyebrow">
+              <svg class="sparkle-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+                  fill="currentColor"
+                />
+              </svg>
+              A Christmas wish, just for you
+            </p>
+
+            <h1 class="hero__title" aria-label="Merry Christmas, Mama">
+              <span class="hero__merry" aria-hidden="true">Merry</span>
+              <span class="hero__christmas" aria-hidden="true">Christmas<span class="hero__comma">,</span></span>
+              <span class="hero__mama" aria-hidden="true">Mama</span>
+            </h1>
+
+            <p class="hero__lead">
+              For the <em>heart of our home</em>, and the warmth of every Christmas we share.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button" href="#letter">
+                <span>Open your letter</span>
+                <span class="button__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M5 12h13M13 6l6 6-6 6"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="portrait">
+              <span class="sparkle sparkle--one" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <span class="sparkle sparkle--two" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <span class="sparkle sparkle--three" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+
+              <figure class="portrait__frame">
+                <div
+                  class="portrait__mask"
+                  role="img"
+                  aria-label="A snow-covered cottage with glowing windows beside a Christmas tree decorated with gold ornaments and ribbons."
+                >
+                  <img
+                    src="/assets/christmas-scene-top.avif"
+                    width="400"
+                    height="268"
+                    alt=""
+                    fetchpriority="high"
+                  />
+                  <img
+                    src="/assets/christmas-scene-bottom.avif"
+                    width="400"
+                    height="270"
+                    alt=""
+                  />
+                </div>
+              </figure>
+
+              <div class="portrait__seal">
+                <svg class="sparkle-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span class="portrait__seal-for">For</span>
+                <span class="portrait__seal-name">Mama</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="letter-section" aria-labelledby="letter-title">
+        <div class="letter-wrap" id="letter">
+          <article class="letter-card">
+            <div class="letter-card__mark" aria-hidden="true">
+              <svg class="sparkle-icon" viewBox="0 0 24 24">
+                <path
+                  d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+
+            <div class="letter__topline" aria-hidden="true">
+              <span></span>
+              <svg class="sparkle-icon" viewBox="0 0 24 24">
+                <path
+                  d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span></span>
+            </div>
+
+            <p class="letter__kicker">A note from the heart</p>
+            <h2 id="letter-title">Dear <em>Mama</em>,</h2>
+
+            <div class="letter__body">
+              <p class="letter__lead">You are the reason Christmas feels like <em>home</em>.</p>
+              <p>
+                Thank you for every meal made with love, every hug that makes a hard day lighter, and
+                every little thing you do that nobody else sees. Your warmth fills our home all year
+                long.
+              </p>
+
+              <blockquote class="letter__quote">
+                <p>
+                  “This Christmas, I wish you quiet mornings, a full table, and a heart full of joy.”
+                </p>
+              </blockquote>
+
+              <p>
+                May your days be merry, your home be bright, and your new year be full of everything
+                that makes you smile.
+              </p>
+            </div>
+
+            <div class="letter__signoff">
+              <p class="letter__signoff-love">With all my love,</p>
+              <p class="letter__signoff-name">Merry Christmas, Mama</p>
+            </div>
+
+            <div class="wax-seal" aria-hidden="true">
+              <svg class="wax-seal__base" viewBox="0 0 120 120">
+                <defs>
+                  <radialGradient id="waxFill" cx="34%" cy="28%" r="82%">
+                    <stop offset="0" stop-color="#c8574d" />
+                    <stop offset=".5" stop-color="#9f322e" />
+                    <stop offset="1" stop-color="#6f1f1d" />
+                  </radialGradient>
+                  <filter id="waxEdge" x="-15%" y="-15%" width="130%" height="130%">
+                    <feTurbulence
+                      type="fractalNoise"
+                      baseFrequency="0.035 0.05"
+                      numOctaves="2"
+                      seed="8"
+                      result="noise"
+                    />
+                    <feDisplacementMap
+                      in="SourceGraphic"
+                      in2="noise"
+                      scale="5"
+                      xChannelSelector="R"
+                      yChannelSelector="G"
+                    />
+                  </filter>
+                </defs>
+                <circle cx="60" cy="60" r="53" fill="url(#waxFill)" filter="url(#waxEdge)" />
+                <circle cx="60" cy="60" r="41" fill="none" stroke="#f1cc8c" stroke-opacity=".72" stroke-width="1.4" />
+                <circle
+                  cx="60"
+                  cy="60"
+                  r="37.5"
+                  fill="none"
+                  stroke="#f1cc8c"
+                  stroke-opacity=".32"
+                  stroke-width=".8"
+                  stroke-dasharray="1 2.5"
+                />
+              </svg>
+              <svg class="wax-seal__star" viewBox="0 0 24 24">
+                <path
+                  d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span class="wax-seal__letter">M</span>
+            </div>
+          </article>
+        </div>
+
+        <footer class="site-footer">
+          <p>Made with love, for <em>Mama</em></p>
+          <svg class="sparkle-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 1c.9 6.2 4.8 10.1 11 11-6.2.9-10.1 4.8-11 11-.9-6.2-4.8-10.1-11-11 6.2-.9 10.1-4.8 11-11Z"
+              fill="currentColor"
+            />
+          </svg>
+          <p>Christmas 2026</p>
+        </footer>
+      </section>
+    </main>
+
+    <div class="sr-only" id="carolStatus" role="status" aria-live="polite"></div>
+  </body>
+</html>
