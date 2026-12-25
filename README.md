@@ -2,6 +2,12 @@
 
 A one-page Christmas card website made with love for Mama.
 
+## Live site
+
+Open the card at **https://admiral228-afk-h.github.io/merry-christmas-mama/**.
+
+The `main` branch holds the source. A GitHub Actions workflow builds the site and publishes it to GitHub Pages.
+
 ## What is inside
 
 - A warm hero with an arched Christmas illustration, soft snowfall and a music-box carol.
@@ -34,5 +40,6 @@ The build output is in `dist/`. The files can be hosted on any static host.
 - `src/main.js` — snowfall and the music-box carol.
 - `public/` — illustration, noise texture and favicon.
 - `worker/index.js` and `deploy.json` — optional Freebuff Sites setup.
+- `.github/workflows/pages.yml` — GitHub Actions workflow for the live GitHub Pages site.
 
 The fonts are Cormorant Garamond, Manrope and Pinyon Script, loaded from Google Fonts.
